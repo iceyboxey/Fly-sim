@@ -1,0 +1,22 @@
+{
+  "name": "fly-sim",
+  "version": "1.0.0",
+  "description": "Fly Sim: tiny legged flies that learn to move, with a multiplayer arena (tag / no tag)",
+  "main": "server.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js",
+    "pretrain": "node pretrain.js 500 multiplayer"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "three": "^0.147.0",
+    "ws": "^8.18.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "iwer": "^2.9.2"
+  }
+}

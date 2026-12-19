@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: fly-sim
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
